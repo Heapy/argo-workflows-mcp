@@ -1,5 +1,5 @@
 [versions]
-detekt = "2.0.0-alpha.7"
+detekt = "2.0.0-alpha.8"
 kotlin = "2.5.0"
 kotlinx-coroutines = "1.11.0"
 kotlinx-serialization = "1.13.0"
@@ -8,7 +8,7 @@ komok-tech = "1.2.0"
 logback = "1.6.8"
 mcp = "0.16.0"
 exposed = "1.6.1"
-sqlite-jdbc = "3.54.1.0"
+sqlite-jdbc = "3.55.0.0"
 
 [libraries]
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
