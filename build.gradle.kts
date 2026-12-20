@@ -47,6 +47,15 @@ configurations.all {
             "org.slf4j:slf4j-api:2.0.20",
         )
     }
+    if (name == "detekt" || name == "detektPlugins") {
+        // Kotlin Analysis API brings conflicting versions through IntelliJ and Caffeine.
+        resolutionStrategy.force(
+            "com.google.code.findbugs:jsr305:3.0.2",
+            "org.codehaus.woodstox:stax2-api:4.2.1",
+            "org.checkerframework:checker-qual:3.43.0",
+            "com.google.errorprone:error_prone_annotations:2.28.0",
+        )
+    }
 }
 
 dependencies {
