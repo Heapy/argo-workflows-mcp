@@ -51,9 +51,9 @@ configurations.all {
         // Kotlin Analysis API brings conflicting versions through IntelliJ and Caffeine.
         resolutionStrategy.force(
             "com.google.code.findbugs:jsr305:3.0.2",
-            "org.codehaus.woodstox:stax2-api:4.2.1",
-            "org.checkerframework:checker-qual:3.43.0",
-            "com.google.errorprone:error_prone_annotations:2.28.0",
+            "org.codehaus.woodstox:stax2-api:4.3.2",
+            "org.checkerframework:checker-qual:4.5.0",
+            "com.google.errorprone:error_prone_annotations:2.54.0",
         )
     }
 }
